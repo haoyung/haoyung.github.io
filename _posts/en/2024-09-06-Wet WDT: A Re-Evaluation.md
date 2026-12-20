@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Wet WDT: A Re-Evaluation"
-description: "Wet WDT—said to enhance both extraction and flavor, but is it truly that magical?"
+description: "Wet WDT—said to boost both extraction and flavor—is it really that magical?"
 tag: [experiment, pourover]
 category: article
 imgfolder: WWDT
@@ -9,7 +9,7 @@ image: /assets/images/WWDT/wwdt_cover.webp
 image_width: 3080
 image_height: 3080
 image_size: wide
-image_caption: "Performing Wet WDT when brewing Pulsar"
+image_caption: "Wet WDT during a Pulsar brew"
 language_reference: wwdt
 usemathjax: true
 redirect_from:
@@ -19,30 +19,27 @@ redirect_from:
   - /en/articles/Wet-WDT-A-Re-Evaluation
 ---
 
-*Disclaimer: All English content in this blog is AI-translated. Apologies for any quirks–blame the bots!*
-{: .text-center }
-
 ### Introduction
 
 <!-- sep -->
 
-Wet WDT, popularized by the notable [Barista Hustle blog post](https://www.baristahustle.com/blog/Wet-weiss-distribution/) two years ago (though Lance Hedrick was experimenting with it even earlier), is said to enhance coffee brewing and increase extraction yield. However, I found the conclusions in Barista Hustle's post somewhat premature and occasionally contradictory to my own experiences. Thus, I decided to re-evaluate Wet WDT’s effects on brewing, leading to some surprising insights: we may want to avoid Wet WDT—at least under specific conditions.
+In a [blog post](https://www.baristahustle.com/blog/Wet-weiss-distribution/) published two years ago, Barista Hustle argued that Wet WDT substantially improves extraction—both its yield and quality—and it quickly became one of the "newest" techniques in coffee (even though Lance Hedrick had been using it earlier). Their conclusion felt a bit premature to me, though, and didn't really line up with my own experience over the past couple of years. So I ran an experiment to re-evaluate what Wet WDT actually does, and ended up with a fairly counterintuitive takeaway: at least under the conditions tested here, Wet WDT probably isn't necessary, and may even be worth avoiding.
 
 <!-- /sep -->
 
-As always, the experimental data is [open-source](https://docs.google.com/spreadsheets/d/1mynPFElhgOCA7uGLETg_qh0JQ5UOTXj3xD7DsgH5ZcE/edit?usp=sharing). Feel free to use it, and please share any findings with me!
+As always, all the experimental data is [publicly available](https://docs.google.com/spreadsheets/d/1mynPFElhgOCA7uGLETg_qh0JQ5UOTXj3xD7DsgH5ZcE/edit?usp=sharing). Feel free to use it, and let me know if you find anything interesting!
 
 ### What is Wet WDT (WWDT)?
 
-Before diving into Wet WDT, let's recap WDT. WDT stands for Weiss Distribution Technique, introduced by John Weiss in 2005. It has become a common method for evenly distributing coffee grounds.
+Before getting into Wet WDT, let's quickly recap WDT. WDT stands for the Weiss Distribution Technique, introduced by John Weiss in 2005, and it has since become a standard way to distribute coffee grounds evenly.
 
-WDT involves using needle-like tools to stir the coffee grounds, breaking up clumps and ensuring uniform distribution. Though it started for espresso, it's now used for leveling grounds in a pour-over dripper, making the coffee bed fluffier and aiding in the bloom phase.
+The idea is simple: you stir the dry grounds with thin needles to break up clumps and even out the bed. While it started in espresso puck prep, people have increasingly adopted it for pourover as well, using it to level the grounds in the dripper so the bed stays fluffy, making it easier to bloom evenly.
 
-As WDT gained popularity, it naturally adapted to more scenarios. Wet WDT, as the name suggests, is a "wet" variant of WDT. This involves using WDT tools to stir the coffee grounds halfway through the pour-over, typically during the bloom phase. However, be cautious—it can easily clog the filter paper!
+Once WDT caught on, people naturally started looking for other ways to use it. Wet WDT, as the name implies, is the "wet" version: stirring the coffee bed with a WDT tool after you've started pouring. It's usually done during the bloom, but nothing stops you from doing it later in the brew (good luck not clogging the filter, though!).
 
 ### Barista Hustle's Blog Post
 
-Wet WDT caught on in the latter half of 2022, mainly due to [this blog post](https://www.baristahustle.com/blog/Wet-weiss-distribution/) by Barista Hustle. They conducted an experiment using Tricolate, brewing ten cups of coffee—five with the usual method and five with Wet WDT during the bloom phase.
+Wet WDT really took off in the second half of 2022, largely thanks to [the blog post](https://www.baristahustle.com/blog/Wet-weiss-distribution/) by Barista Hustle. In their experiment, they brewed ten cups on a Tricolate using their standard recipe—half with Wet WDT during the bloom and half without.
 
 <div class="row mt-lg-6 mt-5 mb-lg-6 mb-5 justify-content-center text-center">
     <div class="col-md-12">
@@ -51,111 +48,108 @@ Wet WDT caught on in the latter half of 2022, mainly due to [this blog post](htt
     </div>
 </div>
 
-They found that Wet WDT increased the average total brew time (TBT) from 266 to 334 seconds and the average extraction yield (EY) from 21.66% to 23.33%—an increase of 1.67%.
+They found that Wet WDT raised the average total brew time (TBT) from 266 to 334 seconds, and bumped the average extraction yield (EY) from 21.66% all the way to 23.33%: a full 1.67% jump.
 
-You might wonder, as I did, **how much of this increase in extraction yield is related to the extended brew time?** Any agitation technique, including Wet WDT, is likely to increase both brew time and yield. That's because agitation speeds up fines migration, causing filter clogging, which slows down the flow rate and naturally leads to a higher extraction yield due to longer contact time between coffee and water.
+If you're anything like me, your first question here is probably: how much of that extra EY actually came from Wet WDT itself, and how much was simply a byproduct of the longer brew time? After all, just about any form of agitation, Wet WDT included, tends to raise both TBT and EY. Agitation speeds up fines migration, which clogs the filter and slows the flow rate; the longer contact time then naturally pushes EY higher.
 
-Barista Hustle concluded (for details, please refer to the original article):
+After walking through their reasoning, Barista Hustle reached two conclusions (see the original post for the full argument):
 
-1. The increase in extraction yield from Wet WDT is not solely due to the extended brew time.
-2. Compared to other agitation techniques like stirring, Wet WDT is less likely to cause clogging.
+1. The jump in EY from Wet WDT isn't solely due to the longer brew time.
+2. Compared to other agitation techniques like stirring, Wet WDT is less likely to clog the filter.
 
-From these conclusions, Wet WDT seems almost magical. Not only does it gently agitate and increase extraction yield, but it also avoids clogging. After reading this article, like many coffee enthusiasts worldwide, I couldn't help but feel the urge to stir with a WDT tool during the bloom.
+From those conclusions, Wet WDT sounds almost magical: a gentle form of agitation that resists clogging while still dramatically boosting extraction. After reading that post, I was just like coffee nerds everywhere—it felt wrong not to give the bloom a few stirs with a WDT tool.
 
-But is Wet WDT really that magical? Some subsequent events made me doubtful, motivating me to write this article. I aimed to answer the question I had when I first read Barista Hustle's article:
+Still, is Wet WDT really that magical? A few things I ran into later made me start having doubts, which eventually led to this article. I wanted to run an experiment to answer the question I had the very first time I read Barista Hustle's post:
 
-How much of the increase in extraction yield from Wet WDT is directly related to it, and how much is simply due to the extended brew time?
+How much of the extra extraction yield from Wet WDT comes from the technique itself, and how much is simply a result of the longer brew time?
 {: .h4 .quote }
 
 ### Wet WDT and Agitation
 
-Barista Hustle claims that Wet WDT is less likely to cause clogging compared to other agitation techniques. This led me to believe that Wet WDT is fundamentally different. But is it?
+Because Barista Hustle claimed Wet WDT was less prone to clogging than other forms of agitation, I walked away thinking it was somehow fundamentally different. But is it?
 
-The first thing that made me doubt was [Rohan (PocketScienceCoffee)](https://www.instagram.com/pocketsciencecoffee/)'s article [Wet-WDT (WWDT) for Coarse-grind Percolation](https://pocketsciencecoffee.com/2022/11/10/Wet-wdt-wwdt-for-coarse-grind-percolation/). In short, Rohan likes the flavor separation of extremely coarse grinds, but overly coarse grinds result in too fast a flow rate and too short a brew time, leading to low extraction yield. To increase the extraction yield, Rohan uses Wet WDT to induce fines migration, clogging the filter paper and significantly extending the brew time.
+What first made me second-guess that was [Rohan (PocketScienceCoffee)](https://www.instagram.com/pocketsciencecoffee/)'s post, [Wet-WDT (WWDT) for Coarse-grind Percolation](https://pocketsciencecoffee.com/2022/11/10/Wet-wdt-wwdt-for-coarse-grind-percolation/). In short, Rohan likes the flavor separation of very coarse grinds, but grinding that coarse makes the brew drain too fast, cutting contact time short and leaving EY (and TDS) too low. To get extraction up, he uses Wet WDT to intentionally trigger fines migration, clog the filter, and stretch out the brew time.
 
-When I first read this article, I was skeptical because I thought Wet WDT was a "gentle" technique incapable of causing fines migration and clogging.
+When I first read Rohan's post, I was skeptical. In my head, Wet WDT was still this gentle technique, hardly the right tool for triggering fines migration and stalling a brew.
 
-However, after trying it myself, I realized I was completely wrong.
-{: .h4 .quote }
+Then I tried it myself, and realized I couldn't have been more wrong.
 
-Using a very coarse grind where the total brew yield wouldn't exceed 2 minutes, performing Wet WDT during the bloom phase can easily clog the filter paper, extending the total brew yield to nearly 10 minutes. This shows that Wet WDT is actually the opposite of the "gentle" technique I had imagined. It causes very intense agitation, and while it increases extraction yield, it also accelerates fines migration as a side effect (although in Rohan's parameters, this is expected). In this respect, it is no different from other agitation techniques.
+Even with a very coarse grind where a brew would normally finish in under 2 minutes, doing Wet WDT during the bloom can easily stall the filter and push the TBT close to 10 minutes—far from the "gentle" technique I'd pictured. While it raises EY, it also speeds up fines migration as a side effect (though in Rohan's recipe, that's the whole point). On that front, it's no different from any other agitation technique.
 
-This made me reconsider the conclusions of Barista Hustle's article. Since I confirmed that Wet WDT significantly accelerates fines migration and is far from the "gentle" method claimed in the original article, could it be that Wet WDT is not as "magical" as it seems? The way Wet WDT increases both brew time and extraction yield may not be fundamentally different from other agitation techniques.
+That got me rethinking Barista Hustle's conclusions. Once I saw firsthand that Wet WDT dramatically accelerates fines migration, and is nowhere near as "gentle" as claimed, I started wondering whether it's really as "magical" as it seemed. Maybe the way it extends brew time and boosts EY isn't fundamentally different from any other form of agitation after all.
 
-### Experimental Concept
+### The Question and the Right Tool to Answer It
 
-My goal was to determine: How much of the increase in extraction yield from Wet WDT during the bloom phase is due to Wet WDT itself, and how much is just a result of the extended brew time?
+What I wanted to find out was straightforward: when you do Wet WDT during the bloom, how much of the gain in EY comes from Wet WDT itself, and how much is simply from the longer TBT?
 
-Let's say I have two brews with all parameters being the same, including total brew time, except that one performed Wet WDT during the bloom phase and the other did not. The answer would be clear; I would just need to measure the extraction yield of both brews.
+Imagine two brews that are identical in every way, including TBT, except that one gets Wet WDT during the bloom and the other doesn't. Answering the question would be trivial: just measure the EY of both cups and compare.
 
-Unfortunately, this assumption is unrealistic because, as seen in Barista Hustle's experiment, brews with Wet WDT will have longer brew times. To extend the brew time of the brew without Wet WDT, I would have to grind finer, and finer grinds would lead to higher extraction yields. Therefore, I wouldn't be able to determine the true impact of Wet WDT on extraction yield.
+Of course, that's easier said than done. As Barista Hustle's experiment showed, the Wet WDT brew naturally takes longer to drain. Normally, to slow down the control brew and match its TBT, I'd have to grind finer, which would raise EY on its own and ruin the comparison.
 
-In other words, I need to change the flow rate without altering any other factors, and then it hit me—I have just the right equipment for this!
+In other words, I needed a way to change the flow rate without touching any other variable. Then it struck me: I already had just the right tool for the job.
 
 Yes, I'm talking about the Pulsar.
 
-### Experimental Procedure
+### Experimental Design
 
-By using the Pulsar's valve to control the flow rate, I could reduce the flow rate of the brew without Wet WDT to match that of the brew with Wet WDT.
+With the Pulsar's valve, I could slow down the control brew to match the Wet WDT brew's TBT.
 
-This idea is quite simple but not very practical because adjusting to the exact same total brew time is difficult. Therefore, I decided to brew with and without Wet WDT using different valve settings and then use curve fitting to predict the extraction yield for each group at various total brew times.
+That's simple in theory, though tricky in practice: dialing the valve to hit the exact same TBT down to the second is nearly impossible. Instead, I brewed both with and without Wet WDT across several valve settings, then fitted curves to estimate EY for each group across a range of brew times.
 
-#### Grouping
+#### Test Groups
 
-Due to the complexity of this experiment, I first conducted a simple preliminary experiment to ensure the chosen parameters were stable and representative. The main differences between the preliminary and main experiments were the grouping methods and the number of groups.
+Because the full experiment is fairly involved, I ran a quick preliminary test first to make sure the recipe was stable and representative. The only difference between the preliminary and main experiments is how the brews were grouped and how many repeats I ran for each group.
 
 ##### Preliminary Experiment
 
-Three brews were conducted:
+Three brews:
 
-1. Experimental group (Wet WDT, WWDT): Wet WDT during the bloom phase.
-2. Control group-fast (Control-fast, CTL-fast): Only swirling during the bloom phase to evenly mix water and coffee, with the valve fully open.
-3. Control group-slow (Control-slow, CTL-slow): Only swirling during the bloom phase to evenly mix water and coffee, with the valve opened to about 22.5 degrees.
+1. Experimental (WWDT): Wet WDT during the bloom, valve fully open (0°).
+2. Control-fast (CTL-fast): Swirl only (Rao spin) during the bloom to saturate the grounds, valve fully open (0°).
+3. Control-slow (CTL-slow): Swirl only (Rao spin) during the bloom to saturate the grounds, valve closed by about 22.5° (roughly three-quarters open).
 
 ##### Main Experiment
 
-The main experiment was divided into two major groups, each subdivided into three smaller groups:
+I split the main experiment into two groups, each tested at three valve settings, with two brews per setting:
 
-1. Experimental group (Wet WDT, WWDT): Wet WDT during the bloom phase.
-   - Experimental group-fast (WWDT-fast): Valve fully open.
-   - Experimental group-mid (WWDT-mid): Valve opened to about 22.5 degrees.
-   - Experimental group-slow (WWDT-slow): Valve opened to about 45 degrees.
-2. Control group (Control, CTL): Only swirling during the bloom phase to evenly mix water and coffee.
-   - Control group-fast (CTL-fast): Valve fully open.
-   - Control group-mid (CTL-mid): Valve opened to about 22.5 degrees.
-   - Control group-slow (CTL-slow): Valve opened to about 45 degrees.
-
-Each group was brewed twice to ensure consistency.
+1. Experimental (WWDT): Wet WDT during the bloom.
+   - WWDT-fast: Valve fully open (0°).
+   - WWDT-mid: Valve closed by about 22.5° (roughly three-quarters open).
+   - WWDT-slow: Valve closed by about 45° (roughly half open).
+2. Control (CTL): Swirl only (Rao spin) during the bloom to saturate the grounds.
+   - CTL-fast: Valve fully open (0°).
+   - CTL-mid: Valve closed by about 22.5° (roughly three-quarters open).
+   - CTL-slow: Valve closed by about 45° (roughly half open).
 
 #### Brewing Parameters
 
-The parameters used here are adapted from PocketScienceCoffee's article [How to brew with Pulsar (coming from V60)](https://pocketsciencecoffee.com/2023/10/01/how-to-brew-on-pulsar-coming-from-v60/). The coffees brewed in the preliminary and main experiments are SEY's [Worka Chelbessa](https://www.seycoffee.com/products/2024-worka-chelbessa-lot-10-ethiopia) and [Heza](https://www.seycoffee.com/products/2024-heza-nkonge-hill-reserve-lot-2-burundi)—one of the best Burundi this season, respectively.
+The base recipe is adapted from PocketScienceCoffee's [How to brew with Pulsar (coming from V60)](https://pocketsciencecoffee.com/2023/10/01/how-to-brew-on-pulsar-coming-from-v60/). For the preliminary experiment, I brewed SEY's [Worka Chelbessa](https://www.seycoffee.com/products/2024-worka-chelbessa-lot-10-ethiopia); for the main experiment, I used [Heza](https://www.seycoffee.com/products/2024-heza-nkonge-hill-reserve-lot-2-burundi), easily one of the best washed Burundis of the season.
 
-- Coffee-to-water ratio: 20g of coffee to 360g of water (1:18)
+- Coffee-to-water ratio: 20g:360g (1:18)
 - Water temperature: 100°C
-- Water quality: distilled water
-  - After brewing, re-mineralize the water to approximately 30GH and 15KH, with equal concentration of Ca<sup>2+</sup> and Mg<sup>2+</sup>.
-- Grind size: burr gap set to 500 µm from lock (equivalent to #6.4 on my Lagom P100, which has a chirp to lock distance of about 20 µm)
+- Brewing water: distilled water
+  - Remineralized post-brew to roughly 30 ppm GH and 15 ppm KH, with a 1:1 ratio of Ca<sup>2+</sup> to Mg<sup>2+</sup>.
+- Grind size: burr gap set to 500 µm from lock (#6.4 on my LAGOM P100, which has a chirp-to-lock distance of about 20 µm)
 
-#### Detailed Brewing Steps
+#### Brewing Steps
 
-1. Separate the Pulsar's wall and base.
-2. Close the valve, pour a small amount of hot water into the base, just enough to submerge the ribs at the bottom.
-3. Place the filter paper inside; it will float on the water.
-4. Open the valve; the filter paper will adhere neatly to the bottom.
-   - This ensures no air bubbles are trapped between the valve and filter paper, allowing for smoother water flow.
-5. Install the wall onto the base and close the valve.
-6. Measure 20 g of coffee, grind, and pour into the filter, leveling the grounds (a WDT tool is recommended).
-7. (With the valve closed) Place the disperser on top, pour in 60g of water.
-8. Each group uses a different method during the bloom:
-   - Wet WDT: Use a WDT tool (I used Barista Hustle Tools' [the Comb](https://baristahustletools.com/products/the-comb)) for a more aggressive deep Wet WDT, stirring deep into the coffee bed, as demonstrated in the video below.
-   - Control: Perform two swirls for both clockwise and counterclockwise to ensure all grounds contact the water.
-9. At 0:30, fully open the valve to drain the water.
+1. Separate the Pulsar's brew chamber from its base.
+2. Close the valve and pour a small splash of hot water into the base, just enough to submerge the bottom ribs.
+3. Drop the filter in so it floats on the water.
+4. Open the valve; as the water drains, the filter will settle flush against the bottom.
+   - This keeps air bubbles from getting trapped between the valve and the filter, helping keep the flow stable during the brew.
+5. Reattach the chamber to the base and close the valve.
+6. Weigh out 20g of coffee, grind it, pour it into the brewer, and level the bed ("dry" WDT works well here).
+7. With the valve still closed, place the disperser on top and quickly pour in 60g of water.
+8. Depending on the group:
+   - Wet WDT: Use a WDT tool (I used Barista Hustle Tools' [the Comb](https://baristahustletools.com/products/the-comb)) for a fairly aggressive deep Wet WDT, stirring all the way to the bottom of the bed (see the video below).
+   - Control: Give the brewer two clockwise and two counterclockwise swirls (Rao spins) to make sure all the grounds are saturated.
+9. At 0:30, open the valve all the way to let the bloom drain.
 10. At 0:50, close the valve.
-11. At 1:00, quickly pour up to 230g at about 8–10 ml/s, then perform a swirl.
-12. Open the valve to the set direction.
-13. When the water level reaches the 100 ml mark on the side of the Pulsar, close the valve and pour water to 360 g at about 8–10 ml/s, then perform another swirl.
-14. Open the valve to the set direction, wait for the water to fully drain, record the total brew time, and take a sample for measuring the TDS and extraction yield.
+11. At 1:00, pour quickly up to 230g at around 8–10 ml/s, then give it one clockwise and one counterclockwise swirl.
+12. Open the valve to the target setting.
+13. When the water level drops to the 100 ml mark on the side of the Pulsar, close the valve, pour up to 360g at around 8–10 ml/s, and give it one clockwise and one counterclockwise swirl.
+14. Open the valve to the target setting, wait until all the water has drained, record the TBT, and take a sample to measure TDS and EY.
 
 <div class="row mt-lg-6 mt-5 mb-lg-6 mb-5 justify-content-center text-center">
     <div class="col-md-12">
@@ -168,15 +162,14 @@ The parameters used here are adapted from PocketScienceCoffee's article [How to 
 
 ### Preliminary Experiment
 
-#### Experimental Results
+#### Results
 
-I recorded the total brew time (TBT) and extraction yield (EY) for the three brews in the preliminary experiment, as shown in Table 1 and Figure 1.
+Table 1 and Figure 1 show the TBT and EY for the three preliminary brews.
 
 | Preliminary Exp. | WWDT   | CTL-fast | CTL-slow |
 | ------------ | ----------------- | ----------------- | ----------------- |
 | TBT (s) | 263    | 187      | 269      |
 | EY (%) | 21.30% | 20.65%   | 21.52%   |
-| Notes | Noticeably more astringent |  |  |
 
 <div class="row mb-lg-6 mb-5 justify-content-center text-center">
     <div class="col-md-12">
@@ -186,139 +179,183 @@ I recorded the total brew time (TBT) and extraction yield (EY) for the three bre
 
 <div class="row mt-lg-6 mt-5 mb-lg-6 mb-5 justify-content-center text-center">
     <div class="col-md-12">
-        <img width="2400" height="1800" src="/assets/images/{{ page.imgfolder }}/fig1.webp" alt="" class="img-fluid image-wide">
-        <span class="image-description" markdown="span">Figure 1: Scatter plot of total brew time and extraction yield in the preliminary experiment</span>
+        <img width="2400" height="1800" src="/assets/images/{{ page.imgfolder }}/fig1.svg" alt="" class="img-fluid image-wide">
+        <span class="image-description" markdown="span">Figure 1: Total brew time vs. extraction yield in the preliminary experiment</span>
     </div>
 </div>
 
-Observing Table 1 and Figure 1, we can see:
+Two things jump out from Table 1 and Figure 1:
 
-1. Both WWDT and CTL-fast had the valve fully open during brewing, but WWDT had a significantly longer total brew time, confirming that Wet WDT accelerates fines migration.
-2. WWDT and CTL-slow had similar total brew times and extraction yields.
+1. Both WWDT and CTL-fast were brewed with the valve fully open, yet WWDT took much longer to drain, confirming that Wet WDT slows the flow rate.
+2. WWDT and CTL-slow ended up with very similar TBT and very similar EY.
 
 #### Discussion
 
-The extraction yields of WWDT and CTL-slow are what we aim to compare in this experiment. It can be seen that after eliminating the influence of total brew time, the extraction yields are similar, indicating that Wet WDT does not improve extraction yield.
+Comparing WWDT against CTL-slow is really the point of this experiment. Once their brew times are in the same ballpark (263 vs. 269 seconds), their extraction yields are right next to each other too (21.30% vs. 21.52%): Wet WDT didn't raise EY at all.
 
-For such seemingly counterintuitive results, I propose two hypotheses:
+To explain this somewhat counterintuitive result, I came up with two hypotheses:
 
-- **Hypothesis 1:** The effect of Wet WDT on improving extraction yield is purely due to the extended total brew time and has nothing to do with stirring or helping the coffee and water mix.
-- **Hypothesis 2:** The stirring and mixing effect of Wet WDT still improves extraction yield, but the accelerated fines migration results in poor subsequent extraction conditions. For example, channels may form in the coffee bed, or a more clogged filter paper might increase the ratio of bypass water<sup class="footnote-sup">[A]</sup>, resulting in a decrease in extraction yields. This back-and-forth effect cancels out, resulting in similar extraction yields.
+- Hypothesis 1: Wet WDT boosts EY solely by extending the brew time, and the stirring and mixing itself doesn't add anything to extraction.
+- Hypothesis 2: The stirring and mixing from Wet WDT still help boost EY, but the accelerated fines migration degrades extraction afterward (for instance, by creating channels in the bed, or by clogging the filter enough to increase bypass<sup class="footnote-sup">[A]</sup>), pulling EY back down. Those two opposing effects roughly cancel each other out, leaving EY about the same.
 
-Hypothesis 1 is more intuitive, while Hypothesis 2 arises from the observation that the brew made with Wet WDT had a noticeably more astringent taste compared to the other two cups. I suspect this could be due to a reduced filtering capacity of the coffee bed after channeling, or possibly because some bypass water entered the cup without being filtered by the coffee bed, both of which might allow larger, astringency-causing molecules to pass through.
+Hypothesis 1 is the more intuitive explanation. What made me think of Hypothesis 2 was how the coffee actually tasted: the WWDT cup was noticeably more astringent than the other two. One possible explanation is that channeling may have weakened the coffee bed's filtering ability, or that bypass allowed some water to reach the cup without passing through (and being filtered by) the full bed—either way letting larger, astringency-causing molecules slip through.<sup class="footnote-sup">[B]</sup>
 
-I will look for more clues to confirm or refute these hypotheses in the main experiment.
+Next, I'll look for more clues to test these two hypotheses in the main experiment.
 
 <div class="footnote">
   <div class="footnote-label">[A]</div>
-  <div class="footnote-content" markdown="span">Theoretically, the cylindrical Pulsar is a filter cup without bypass, but could there still be some bypass at the edges of the coffee bed?</div>
+  <div class="footnote-content" markdown="span">In theory, the cylindrical Pulsar is a no-bypass brewer, though who knows?</div>
+</div>
+
+<div class="footnote">
+  <div class="footnote-label">[B]</div>
+  <div class="footnote-content" markdown="span">Of course, Hypothesis 1 could still be the case, with the agitation from Wet WDT itself forcing some of those astringency-causing molecules through the bed and into the cup.</div>
 </div>
 
 ### Main Experiment
 
-#### Experimental Results
+#### Results
 
-I recorded the total brew time and extraction yield of the 12 brews in the main experiment and plotted them in Figure 2. The raw data can be found [here](https://docs.google.com/spreadsheets/d/1mynPFElhgOCA7uGLETg_qh0JQ5UOTXj3xD7DsgH5ZcE/edit?usp=sharing).
-
-<div class="row mt-lg-6 mt-5 mb-lg-6 mb-5 justify-content-center text-center">
-    <div class="col-md-12">
-        <img width="2400" height="1800" src="/assets/images/{{ page.imgfolder }}/fig2.webp" alt="" class="img-fluid image-wide">
-        <span class="image-description" markdown="span">Figure 2: Scatter plot of total brew time and extraction yield in the main experiment</span>
-    </div>
-</div>
-
-From Figure 2, we can see that as brewing time increases, extraction yield also tends to rise. Flavor-wise, I noticed that the groups with Wet WDT generally had higher astringency. Additionally, whether or not Wet WDT was used, the sweetness and mouthfeel of the coffee improved with longer brewing times. Of all the brews, I found CTL-slow to have the best flavor. (Note: These flavor descriptions were not blind-tested and are for reference only.)
-
-Except for the slow groups (WWDT-slow and CTL-slow), the other four groups showed very similar total brew times and extraction yields in their repeated brews, indicating stable brewing.
-
-When the valve is smaller, the flow rate becomes more sensitive to the valve angle. However, since the Pulsar valve lacks a scale, I suspect the instability in the slow groups (WWDT-slow and CTL-slow) is due to not controlling the valve at exactly the same angle during operation.
-
-With these data, we can begin addressing our question: "What proportion of the extraction yield increase from Wet WDT is directly related to it, and how much is simply due to the extended brew time?" We will discuss this in detail in the discussion section.
-
-#### Discussion
-
-After completing the main experiment, we obtained the relationship between total brew time (TBT) and extraction yield (EY) for six brews each with and without Wet WDT. Let's hypothesize what the theoretical relationship between TBT and EY might be.
-
-First, let's make the following assumptions:
-
-1. The maximum EY, the “asymptotic” value of EY the brew approaches if it's long enough, is $$ \text{EY}_{\text{max}} $$, which varies with different coffees, grind sizes, and methods, but we generally believe it to be less than 30%<sup class="footnote-sup">[A]</sup>.
-    <div class="footnote">
-    <div class="footnote-label">[A]</div>
-    <div class="footnote-content" markdown="span">According to Rohan's <a href="https://docs.google.com/spreadsheets/d/1ACJnczVXw5qEg98v6UfmGlW94PU-SdXuaUCUCt9qf50/edit?gid=0#gid=0">experimental data</a>, this number is closer to 26% for light roasts with sufficiently fine grinds.</div>
-    </div>
-2. At any given time, the water extracting the coffee is completely clean (concentration of 0), which is not realistic since the water in the dripper during brewing is usually not clear, meaning we are essentially extracting coffee with coffee. However, for simplicity, we will assume this here.
-3. At any given time $t$, the speed of extraction $r(t)$ is proportional to the concentration difference between the coffee and water. Since we assume the water concentration is 0 in assumption 2, the concentration difference is the proportion of extractable substances remaining in the coffee, which is $$ (\text{EY}_{\text{max}} - \text{EY}(t)) $$, meaning $$ r(t) \propto (\text{EY}_{\text{max}} - \text{EY}(t)) $$.
-
-Based on assumption 3, we can assume $$ r(t) = k(\text{EY}_{\text{max}} - \text{EY}(t)) $$, and by definition $$ \text{EY}(t) = \int_0^t r(\tau) \, d\tau $$, we can solve for:
-
-$$ \text{EY}(t) = \text{EY}_{\text{max}}\left(1 - e^{-kt}\right) $$
-
-Therefore, we will use this theoretical model of TBT and EY to fit the data for both the Wet WDT and non-Wet WDT groups and calculate their respective values of $$ \text{EY}_{\text{max}} $$ and $k$.
+Figure 2 plots the TBT and EY for all 12 brews in the main experiment; you can find the raw data [here](https://docs.google.com/spreadsheets/d/1mynPFElhgOCA7uGLETg_qh0JQ5UOTXj3xD7DsgH5ZcE/edit?usp=sharing).
 
 <div class="row mt-lg-6 mt-5 mb-lg-6 mb-5 justify-content-center text-center">
     <div class="col-md-12">
-        <img width="2400" height="1800" src="/assets/images/{{ page.imgfolder }}/fig3.webp" alt="" class="img-fluid image-wide">
-        <span class="image-description" markdown="span">Figure 3: Scatter plot of data and fitted theoretical curves for the experimental and control groups in the main experiment</span>
+        <img width="2400" height="1800" src="/assets/images/{{ page.imgfolder }}/fig2.svg" alt="" class="img-fluid image-wide">
+        <span class="image-description" markdown="span">Figure 2: Total brew time vs. extraction yield in the main experiment</span>
     </div>
 </div>
 
-It can be observed that the two curves are very similar. In Table 2, I have listed the constants $$ \text{EY}_{\text{max}} $$ and $k$ for the fitted theoretical curves of both groups, along with their $$ p \text{-value} $$ obtained from the Student's t-test.
+Just as expected, Figure 2 shows EY trending upward as brew time increases. In the cup, the Wet WDT brews consistently tasted more astringent. Regardless of whether Wet WDT was used, though, longer brew times brought better sweetness and body, and out of all the brews, CTL-slow was my favorite. (None of these tastings were blind, so take them with a grain of salt.)
 
-| Constants of Fitted Curves  | WWDT   | CTL | $$ p \text{-value} $$ |
-| ------------ | ----------------- | ----------------- | ----------------- |
-| $k$ | 0.0116    | 0.0118      | 0.481      |
-| $$ \text{EY}_{\text{max}} $$ | 23.08% | 23.06%   | 0.807   |
+Outside of the two slow groups, the duplicate brews in the other four groups landed at very similar TBTs and EYs, which suggests the protocol was quite repeatable. I think the extra variance in the slow groups probably just comes down to me not hitting the exact same angle every time: the further closed the valve is, the more sensitive flow rate becomes to tiny changes in angle, and the Pulsar's valve has no markings.
 
-<div class="row mb-lg-6 mb-5 justify-content-center text-center">
-    <div class="col-md-12">
-        <span class="image-description" markdown="span">Table 2: Constants of the fitted theoretical curves and their $p \text{-value}$ for the experimental and control groups in the main experiment</span>
-    </div>
-</div>
-
-While searching for references, I found that Michael from [quantitativecafé](https://quantitativecafe.com/) used a very similar extraction model in his article, [A Simple Model of Extraction](https://quantitativecafe.com/2022/02/26/a-simple-model-of-extraction/). With his help, I used the Markov chain Monte Carlo method (MCMC)<sup class="footnote-sup">[B]</sup> he employed to calculate the 95% confidence intervals for the two fitted curves through sampling, which are plotted in Figure 4.
-
-<div class="footnote">
-  <div class="footnote-label">[B]</div>
-  <div class="footnote-content" markdown="span">For more detailed methods, please refer to the <a href="https://quantitativecafe.com/2022/02/26/a-simple-model-of-extraction/">Error analysis chapter in the original article</a> and another article recommended by Michael, <a href="http://jakevdp.github.io/blog/2014/03/11/frequentism-and-bayesianism-a-practical-intro/">written by Jake VanderPlas</a>.</div>
-</div>
-
-<div class="row mt-lg-6 mt-5 mb-lg-6 mb-5 justify-content-center text-center">
-    <div class="col-md-12">
-        <img width="2400" height="1800" src="/assets/images/{{ page.imgfolder }}/fig4.webp" alt="" class="img-fluid image-wide">
-        <span class="image-description" markdown="span">Figure 4: Scatter plot of experimental and control group data, fitted theoretical curves, and their 95% confidence intervals</span>
-    </div>
-</div>
-
-It can be observed that if we use the conventional criterion of $$ p \text{-value} < 0.05 $$ for significance, then there is no significant difference between the two fitted theoretical curves regarding $$ \text{EY}_{\text{max}} $$ and $k$. This indicates that whether Wet WDT is performed or not does not significantly affect the relationship between TBT and EY. In other words, considering only the extraction yield, performing Wet WDT and simply closing the valve slightly to achieve a longer total brewing time do not result in significant differences. Observing the 95% confidence intervals of the two curves reveals that these intervals almost completely overlap.
-
-In both the preliminary and main experiments, I consistently observed that Wet WDT resulted in a more pronounced astringency. If this observation holds true (which requires more blind tests to confirm), then perhaps we should avoid using Wet WDT when the dripper allows for adjustable flow rates since we can simply turn down the valve for the longer total brew time and a higher extraction yield.
-
-Overall, the main experiment and the preliminary experiment produced similar results:
-
-1. Data-wise, whether Wet WDT is performed or not does not affect the relationship between extraction yield and total brew time. In other words, when the total brew time is the same, performing Wet WDT does not affect the extraction yield.
-2. Flavor-wise, the groups that performed Wet WDT generally had a more astringent taste.
-
-The two hypotheses I proposed in the preliminary experiment were not refuted in the main experiment:
-
-- **Hypothesis 1:** The effect of Wet WDT on improving extraction yield is purely due to the extended total brew time and has nothing to do with stirring or helping the coffee and water mix.
-- **Hypothesis 2:** The stirring and mixing effect of Wet WDT still have the potential to increase the extraction yield, but the accelerated fines migration caused by Wet WDT results in poor extraction conditions later on, such as the formation of channels in the coffee bed or an increased ratio of bypass water, which in turn decreases the extraction yield. These effects might just cancel each other out.
-
-These experimental results clearly indicate that Wet WDT is not "magical" and might even be considered unimpressive. However, whether this conclusion applies universally requires further investigation. For example, in this experiment, we performed an immersion-style bloom with three times the weight of the coffee grounds, ensuring there was plenty of water. But when using less water, would simple swirling be insufficient to fully mix the grounds and water? In such cases, would Wet WDT be more effective? This is quite possible. Additionally, the Wet WDT in this experiment was similar to the method used by Barista Hustle, involving vigorous stirring. Perhaps a super gentler Wet WDT could effectively mix the coffee and water without significantly increasing fines migration, leading to a more even extraction.
-
-### Conclusion
-
-After Barista Hustle published an article claiming that Wet WDT could significantly increase the extraction yield of brewing, Wet WDT quickly gained popularity. However, it also extends the total brew time, leading me to suspect that the increased extraction yield might not be directly related to Wet WDT itself, but rather a result of the extended total brew time due to the increased agitation accelerating fines migration.
-
-This article uses the Pulsar's ability to control flow rate via the valve to answer the question: "How much of the increased extraction yield from Wet WDT is directly related to it, and how much is merely a result of the extended total brew time?" According to the experimental results, we found that Wet WDT does not significantly alter the relationship between total brew time and extraction yield. In other words, when the total brew time is the same, performing Wet WDT does not significantly affect the extraction yield.
-
-Moreover, Wet WDT generally resulted in higher astringency when used with the Pulsar, leading me to believe that when the flow rate of the dripper is controllable, we should avoid using Wet WDT and instead achieve the desired extraction yield by simply adjusting the valve<sup class="footnote-sup">[C]</sup>.
+With this data in hand, we can finally tackle the question we started with: once you account for the longer brew time, how much of Wet WDT's boost to EY actually remains?<sup class="footnote-sup">[C]</sup> Let's look into that next.
 
 <div class="footnote">
   <div class="footnote-label">[C]</div>
-  <div class="footnote-content" markdown="span">When shaking is insufficient to fully mix the coffee and water, it may still be necessary to perform Wet WDT to assist with mixing, but it should be done super gently.</div>
+  <div class="footnote-content" markdown="span">More precisely, the question the next section answers is: once TBT is held in a comparable range, how much difference in EY actually remains between doing Wet WDT and simply closing the valve a bit further?</div>
 </div>
+
+#### Discussion
+
+From the main experiment, we now have TBT and EY measurements for six brews with Wet WDT and six without. Before fitting anything, let's think through what the relationship between TBT and EY should look like.
+
+Start with three simplifying assumptions:
+
+1. There is a maximum extraction yield, $$ \text{EY}_{\text{max}} $$ (the asymptotic limit a brew approaches if given enough time). It varies by coffee, grind size, and brew method, though it's generally thought to be under 30%.<sup class="footnote-sup">[D]</sup>
+    <div class="footnote">
+    <div class="footnote-label">[D]</div>
+    <div class="footnote-content" markdown="span">Based on Rohan's <a href="https://docs.google.com/spreadsheets/d/1ACJnczVXw5qEg98v6UfmGlW94PU-SdXuaUCUCt9qf50/edit?gid=0#gid=0">experimental data</a>, it's closer to 26% for light roasts ground fine enough (though we didn't grind that fine here).</div>
+    </div>
+2. At every moment, the water extracting the coffee is completely fresh (a concentration of 0). Of course, that's not realistic: the liquid sitting in the brewer isn't clear water, so we're really extracting coffee with coffee. Still, we'll make this assumption to keep the math simple.
+3. At any given time $t$, the extraction rate $r(t)$ is proportional to the concentration difference between the coffee and the water. Since we assumed a water concentration of 0 in assumption 2, that difference is simply the remaining extractable fraction in the coffee, $$ (\text{EY}_{\text{max}} - \text{EY}(t)) $$, which gives $$ r(t) \propto (\text{EY}_{\text{max}} - \text{EY}(t)) $$.
+
+From assumption 3, we can write $$ r(t) = k(\text{EY}_{\text{max}} - \text{EY}(t)) $$. Since by definition $$ \text{EY}(t) = \int_0^t r(\tau) \, d\tau $$, solving gives:
+
+$$ \text{EY}(t) = \text{EY}_{\text{max}}\left(1 - e^{-kt}\right) $$
+
+Next, we'll fit this simplified model to the WWDT and control data to estimate $$ \text{EY}_{\text{max}} $$ and $k$ for each group. *Disclaimer:* Keep in mind that each data point comes from a separate brew with a different valve setting (even the timing of the final pour at the 100 ml mark shifts with flow rate), so it's best to treat this exponential curve as an empirical approximation of final EY versus TBT, rather than reading the fitted $$ \text{EY}_{\text{max}} $$ and $k$ as literal single-brew physical constants.
+
+<div class="row mt-lg-6 mt-5 mb-lg-6 mb-5 justify-content-center text-center">
+    <div class="col-md-12">
+        <img width="2400" height="1800" src="/assets/images/{{ page.imgfolder }}/fig3.svg" alt="" class="img-fluid image-wide">
+        <span class="image-description" markdown="span">Figure 3: Data and fitted empirical curves for the experimental and control groups in the main experiment</span>
+    </div>
+</div>
+
+The two fitted curves look remarkably close. Table 2 lists the estimated $$ \text{EY}_{\text{max}} $$ and $k$ for each group.
+
+| Constants of Fitted Curves | WWDT | CTL |
+| ------------ | ----------------- | ----------------- |
+| $k$ | 0.0116 | 0.0118 |
+| $$ \text{EY}_{\text{max}} $$ | 23.08% | 23.06% |
+
+<div class="row mb-lg-6 mb-5 justify-content-center text-center">
+    <div class="col-md-12">
+        <span class="image-description" markdown="span">Table 2: Constants of the fitted curves for the experimental and control groups in the main experiment</span>
+    </div>
+</div>
+
+> Revised December 2026: The original version of this article used Student's t-tests to compare the fitted curve parameters and MCMC to estimate curve intervals. In this revision, I re-analyzed the data using an equivalence test on the EY difference and updated the wording of several conclusions. The original experimental data remains unchanged.
+
+Still, two curves looking similar (or a statistical test failing to find a significant difference between them) doesn't mean we can declare them identical. With a small sample size, even a meaningful difference can easily go undetected simply because we don't have enough data.
+
+Stepping back, the real question probably isn't whether the two curves are mathematically identical, but whether any difference between them is small enough to ignore in practice. For that, we can use an equivalence test.
+
+First, let's define the difference in mean EY between the two groups at a given total brew time $t$ as:
+
+$$ \Delta(t) = \text{EY}_{\text{WWDT}}(t) - \text{EY}_{\text{CTL}}(t) $$
+
+Next, we have to decide how large an EY difference actually matters. Here I chose 0.3% as the equivalence margin: a gap of 0.3% or more (say, 22.0% vs. 22.3% EY) counts as meaningful. (Strictly speaking, that's 0.3 percentage points, written as % below to stay consistent with the rest of the article.) At the 20g dose and 1:18 ratio used here, a 0.3% difference in EY works out to only about 0.06g of dissolved solids (roughly 0.02% TDS, right on the edge of a typical coffee refractometer's margin of error), and it's well below the 1.67% jump reported in Barista Hustle's post. I think that's a reasonable bar for a practical difference in EY, though staying inside this margin obviously doesn't guarantee two cups will taste identical.
+
+Using Two One-Sided Tests (TOST), we can test whether there's enough evidence at a given TBT $t$ that the difference in mean EY falls between −0.3% and +0.3%. At a 0.05 significance level, that's equivalent to checking whether the 90% confidence interval for $$ \Delta(t) $$ sits completely inside that range.
+
+Fitting the six brews in each group with nonlinear least squares, I estimated the standard error of the curve difference from the parameter covariance matrices and computed the 90% confidence intervals for the EY difference $$ \Delta(t) $$ across brew times $t$.<sup class="footnote-sup">[E]</sup> Figure 4 and Table 3 show the results.
+
+<div class="footnote">
+  <div class="footnote-label">[E]</div>
+  <div class="footnote-content" markdown="span">Statistical method: We fitted $$ \text{EY}_{\text{max}} $$ and $k$ separately to each group's 6 EY data points, using a pooled residual variance $$ s^2 = (\text{RSS}_{\text{WWDT}} + \text{RSS}_{\text{CTL}})/(12 - 4) $$. Parameter covariances were estimated from each group's Jacobian and propagated to the difference standard error via the delta method, giving pointwise 90% confidence intervals $$ \hat{\Delta}(t) \pm t_{0.95,\,8} \cdot \text{SE}(t) $$.</div>
+</div>
+
+<div class="row mt-lg-6 mt-5 mb-lg-6 mb-5 justify-content-center text-center">
+    <div class="col-md-12">
+        <img width="2400" height="1800" src="/assets/images/{{ page.imgfolder }}/fig4.svg" alt="" class="img-fluid image-wide">
+        <span class="image-description" markdown="span">Figure 4: Predicted difference in extraction yield between the experimental and control groups at the same total brew time (solid line), its 90% pointwise confidence interval (shaded blue), and the equivalence test bounds (dashed lines)</span>
+    </div>
+</div>
+
+| Total Brew Time (s) | Predicted EY Difference (%) | 90% Confidence Interval (%) |
+| ------------ | ----------------- | ----------------- |
+| 249 | −0.039% | [−0.160%, +0.082%] |
+| 275 | −0.028% | [−0.137%, +0.081%] |
+| 300 | −0.019% | [−0.148%, +0.109%] |
+| 325 | −0.012% | [−0.170%, +0.146%] |
+| 339 | −0.009% | [−0.184%, +0.166%] |
+
+<div class="row mb-lg-6 mb-5 justify-content-center text-center">
+    <div class="col-md-12">
+        <span class="image-description" markdown="span">Table 3: Predicted difference in extraction yield and its 90% confidence interval at selected total brew times</span>
+    </div>
+</div>
+
+Across the shared TBT range covered by both groups (249 to 339 seconds), tested at one-second intervals, the 90% confidence interval stays completely inside our ±0.3% bounds at every single point (maximum TOST $$ p\text{-value} \approx 0.0074 $$). In other words, under this setup and extraction model, it's not just that we didn't see a clear difference in EY; we have solid evidence that the mean EY difference is smaller than 0.3%.<sup class="footnote-sup">[F][G]</sup>
+
+In both the preliminary and main experiments, I also kept noticing that the Wet WDT brews were more astringent. If that holds up (it'll take blind testing to say for sure), then on a brewer that already lets you control flow rate, there may be no reason to do vigorous Wet WDT.
+
+Overall, the main experiment points in the same direction as the preliminary one:
+
+1. In the numbers: under the brewing conditions and extraction model used here, the difference in mean EY across the shared TBT range is small enough to count as practically equivalent (within ±0.3%).
+2. In the cup: the Wet WDT brews generally tasted more astringent (not blind-tested).
+
+Both hypotheses from the preliminary experiment still fit these results:
+
+- Hypothesis 1: Wet WDT raises EY mainly by extending TBT, while the stirring and mixing itself adds little on top of that.
+- Hypothesis 2: The stirring and mixing from Wet WDT still have the potential to boost EY, but accelerated fines migration degrades extraction afterward and drags EY back down, with the two effects roughly canceling out.
+
+Unfortunately, TBT and EY alone can't tell these two hypotheses apart.
+
+These results make it pretty clear that Wet WDT isn't "magical"; in fact, it looks a bit underwhelming. Whether that holds across every brewing setup is still an open question, though. Here, for instance, I used an immersion-style bloom with three times the coffee's weight in water, which is plenty of liquid for a swirl to saturate the bed. With less water during the bloom, swirling alone might not wet the grounds thoroughly—could Wet WDT perform better in that case? Also, the Wet WDT I did here was fairly aggressive, along the lines of Barista Hustle's approach; a much gentler touch might mix the coffee and water evenly without dramatically accelerating fines migration.
+
+<div class="footnote">
+  <div class="footnote-label">[F]</div>
+  <div class="footnote-content" markdown="span">Multiple testing and variance assumptions: Requiring all 91 integer-second time points in the shared range to pass constitutes intersection-union testing, so the overall significance level remains ≤ 0.05 without additional multiplicity correction (note that the shaded blue band represents pointwise 90% confidence intervals, not a 90% simultaneous confidence band). Even if we drop the equal residual variance assumption and use a Welch–Satterthwaite approximation, all 91 time points still pass the ±0.3% test (maximum $$ p \approx 0.0091 $$).</div>
+</div>
+<div class="footnote">
+  <div class="footnote-label">[G]</div>
+  <div class="footnote-content" markdown="span">Model sensitivity: Redoing the analysis with the two-parameter hyperbolic model $$ \text{EY}(t) = \text{EY}_{\text{max}}\,\frac{t}{t + \tau} $$ (which yields lower residuals and estimates $$ \text{EY}_{\text{max}} \approx 25.1\%\text{–}25.6\% $$) to account for the distribution of extraction rates across grind particle sizes and soluble compounds likewise passes the ±0.3% equivalence test at all 91 time points. Using logarithmic or linear local approximations also keeps all 91 time points within the ±0.3% bounds.</div>
+</div>
+
+### Conclusion
+
+Wet WDT took off after Barista Hustle's post claimed it could dramatically boost extraction yield. Because it also lengthens brew time, though, I couldn't help wondering how much of that extra EY actually comes from Wet WDT itself, and how much is just from extra agitation speeding up fines migration and slowing down the drawdown.
+
+To test that, I used the Pulsar's valve to control the flow rate independently. Going by the results, Wet WDT doesn't meaningfully change the relationship between TBT and EY: within a ±0.3% equivalence margin, the two methods are practically equivalent across the shared TBT range. Put simply, if you're doing Wet WDT to push EY higher, just closing the valve a bit to hit a similar brew time gets you virtually the same result.
+
+That doesn't mean Wet WDT can't improve saturation or extraction evenness, only that, at least in this experiment, those effects (if there are any) didn't translate into a higher average EY than simply letting the brew run longer.
+
+On top of that, the Wet WDT brews consistently tasted more astringent. So if your brewer lets you control the flow rate, I'd skip Wet WDT and just dial in the valve to get the extraction you're after.
 
 ### Acknowledgments
 
-- Thanks to Rohan ([@pocketsciencecoffee](https://www.instagram.com/pocketsciencecoffee/)) for providing very detailed feedback on this article, which greatly improved it.
-- Thanks to Michael ([@quantitativecafe](https://www.instagram.com/quantitativecafe)) for offering extensive assistance with error analysis.
+- Thanks to Rohan ([@pocketsciencecoffee](https://www.instagram.com/pocketsciencecoffee/)) for his detailed feedback on this article.
+- Thanks to Michael ([@quantitativecafe](https://www.instagram.com/quantitativecafe)) for all his help with the error analysis.

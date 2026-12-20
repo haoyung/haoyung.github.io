@@ -152,6 +152,14 @@ table {
   margin-left: -0.2rem;
   margin-top: space(2);
   margin-bottom: space(5);
+
+  &:has(+ .footnote) {
+    margin-bottom: space(2);
+  }
+
+  + .footnote {
+    margin-top: space(0);
+  }
 }
 
 .footnote-label {

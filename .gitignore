@@ -7,3 +7,5 @@ _site
 Gemfile.lock
 __pycache__/
 .claude/
+.venv/
+.DS_Store
